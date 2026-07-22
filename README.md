@@ -2,6 +2,10 @@
 
 A two-player Snake and Ladder game built using HTML, CSS, and JavaScript.
 
+## 🌐 Live Demo
+
+👉 https://sejallm.github.io/Snake-Ladder-Game/
+
 ## Features
 
 - 🎲 Dice Roll
