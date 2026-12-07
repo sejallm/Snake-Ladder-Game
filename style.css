@@ -208,3 +208,43 @@ button{
     width:100% !important;
     height:100% !important;
 }
+/* PASTEL THEME */
+
+body{
+    background:#fdf1f3 !important;
+}
+
+.leftPanel{
+    box-shadow:0 10px 25px rgba(214,150,175,.35) !important;
+}
+
+#board{
+    box-shadow:0 10px 25px rgba(214,150,175,.4) !important;
+}
+
+#dice{
+    border-color:#e7a4b8 !important;
+}
+
+button{
+    color:#7a4a5c !important;
+    font-weight:600 !important;
+    border-radius:999px !important;
+    box-shadow:0 4px 10px rgba(214,150,175,.35) !important;
+}
+
+#rollBtn{
+    background:#f9c6d3 !important;
+}
+
+#rollBtn:hover{
+    background:#f4aec1 !important;
+}
+
+#restartBtn{
+    background:#d9ccf5 !important;
+}
+
+#restartBtn:hover{
+    background:#c8b7f0 !important;
+}
